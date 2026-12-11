@@ -1,5 +1,4 @@
-# **Ex.No.10 – Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns**
-
+# **Ex.No.10 – Capstone Mini Project - Prompt Engineering for Real-world Engineering Application
 ###  Date: 10-12-2026
 
 ### **Register Number:** 212225050027
