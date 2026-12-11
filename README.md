@@ -1,4 +1,4 @@
-# **Ex.No.10 – Capstone Mini Project - Prompt Engineering for Real-world Engineering Application
+# Ex.No.10 – Capstone Mini Project - Prompt Engineering for Real-world Engineering Application
 ###  Date: 10-12-2026
 
 ### **Register Number:** 212225050027
